@@ -40,4 +40,4 @@ A personal finance companion Android app designed to track your expenses. Built 
 ## 📫 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/nitish-choubey-03b552297/]
-- **Email:** [YOUR_EMAIL@HERE.com](mailto:nitishchoubey1234@gmail.com)
+- **Email:** [nitishchoubey1234@gmail.com](mailto:nitishchoubey1234@gmail.com)

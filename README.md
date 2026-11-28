@@ -43,7 +43,7 @@ Right now I'm working on advanced backend engineering and DSA.
 ### 🍱 GoTiffin
 A tiffin delivery app for Android, built with Kotlin and Jetpack Compose and live on the Google Play Store. It has two sides: a customer app for ordering meals, and a Tiffin Partner app where restaurants manage their menus and orders.
  
-[**Get it on Google Play**](PASTE_PLAY_STORE_LINK)
+[**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.kromps.gotiffin)
  
 ### 🩺 MedGen.AI
 A clinical AI assistant that turns patient notes (text or PDF) into summaries and confidence-scored differential diagnoses. The retrieval pipeline runs fully offline over 12 conditions, using Sentence-BERT embeddings and FAISS, with no external APIs. Doctors approve or reject the AI output before a patient ever sees it.

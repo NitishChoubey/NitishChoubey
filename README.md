@@ -1,4 +1,4 @@
-<img src="assets/github-banner.svg" alt="Nitish Choubey - Software Engineer, Backend Developer, Mobile App Development (Android)" width="100%">
+<img src="github-banner.svg" alt="Nitish Choubey - Software Engineer, Backend Developer, Mobile App Development (Android)" width="100%">
 <br>
 I'm a final-year B.Tech IT student at IIIT Sonepat. I build Android apps and the backends that sit behind them, and I'm looking for internships and full-time SDE roles. My app **GoTiffin** is live on the Google Play Store.
  

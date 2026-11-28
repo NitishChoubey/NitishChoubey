@@ -8,7 +8,7 @@ Right now I'm working on advanced backend engineering and DSA.
  
 - 🎓 **Education:** B.Tech in Information Technology, IIIT Sonepat (final year)
 - 💻 **Looking for:** SDE, backend and Android developer roles
-- 🛠️ **Work with:** Kotlin, Java, Jetpack Compose, Python, Spring Boot, FastAPI
+- 🛠️ **Work with:** Java, Kotlin, Jetpack Compose, Spring Boot, RAG, GenAI
 - 🌱 **Currently learning:** advanced backend engineering and DSA
 ## Tech Stack
  
